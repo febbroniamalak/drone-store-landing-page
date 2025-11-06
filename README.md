@@ -19,5 +19,4 @@ It includes sections like product cards, a hover effects area, and a styled foot
 
 ## 👩‍💻 Author
 **Febbronia Malak**
-# drone-store-landing-page
 A responsive landing page for DJI drone accessories, built with HTML, CSS, and Font Awesome
