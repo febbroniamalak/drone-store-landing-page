@@ -1,0 +1,939 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.clear {
+    clear: both;
+}
+
+.nav {
+    background-color: #F5F3FF;
+    padding: 15px 0;
+    border-bottom: 1px #DDD6FF solid;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999999999;
+}
+
+body {
+    padding-top: 150px;
+    overflow-x:hidden;
+    margin: 0;
+    
+}
+
+.nav .container {
+    width: 80%;
+    margin: auto;
+
+}
+ .logo i {
+    background-color: #8E51FF;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 50px;
+    line-height: 23px;
+    font-size: 20px;
+}
+ .logo {
+    float: left;
+    width: 50%;
+    font-size: 25px;
+    color: rgb(51, 51, 51);
+    font-weight: 700;
+    line-height: 32px;
+}
+
+.nav .container .links {
+    float: right;
+    width: 50%;
+    margin: 10px 0;
+}
+
+.nav .container .links li {
+    list-style: none;
+    float: left;
+    padding: 0 20px;
+
+}
+
+.nav .container .links li a {
+    position: relative;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgb(82, 82, 82);
+    line-height: 24px;
+    transition: color 0.3s ease;
+}
+
+.nav .container .links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 1.5px;
+    background-color: #8E51FF;
+    transition: width 0.3s ease;
+
+}
+
+.nav .container .links li a:hover {
+    color: #8E51FF;
+}
+
+.nav .container .links li a:hover::after {
+    width: 100%;
+}
+
+.hero .container {
+    width: 80%;
+    margin: auto;
+
+}
+
+.hero .container .image-section {
+    float: left;
+    width: 50%;
+    border: 2px rgb(215, 214, 214) solid;
+    padding: 20px 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.hero .container .image-section img {
+    width: 100%;
+    border-radius: 20px;
+    height: 500px;
+
+}
+
+.hero .container .offer-box p {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    color: rgb(255, 255, 255);
+    background-color: #8E51FF;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hero .container .content-section {
+    float: left;
+    width: 50%;
+    padding-left: 60px;
+    margin-top: 5px;
+
+}
+
+.hero .container .content-section .head span {
+    background-color: #A684FF;
+    border-radius: 20px;
+    color: #fff;
+    padding: 6px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-right: 10px;
+}
+
+.hero .container .content-section span {
+    color: #8E51FF;
+
+}
+
+.hero .container .content-section h1 {
+    color: rgb(51, 51, 51);
+    font-size: 48px;
+    line-height: 60px;
+    font-weight: 700;
+    margin: 20px 0 30px 0;
+}
+
+.hero .container .content-section p {
+    color: rgb(51, 51, 51);
+    font-size: 20px;
+    line-height: 33px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.hero .container .content-section .body {
+    margin: 20px 0;
+}
+
+.hero .container .content-section .body span {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hero .container .content-section .body .first {
+    color: rgb(51, 51, 51);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+
+}
+
+.hero .container .content-section .body .second {
+    text-decoration: line-through;
+    color: rgb(51, 51, 51);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    padding: 0 20px;
+}
+
+.hero .container .content-section .body .th-bg {
+    background-color: #FFE2E2;
+    padding: 6px 15px;
+    color: oklch(0.577 0.245 27.325);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    border-radius: 20px;
+}
+
+.hero .container .content-section .body p {
+    color: rgb(51, 51, 51);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-top: 15px;
+}
+
+.hero .container .content-section .buttons i {
+    margin-right: 10px;
+}
+
+.hero .container .content-section .buttons .btn1 {
+    background-color: #8E51FF;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    padding: 15px 50px;
+    border-radius: 50px;
+    width: 550px;
+    border:none;
+    margin-bottom: 20px;
+    transition: all 0.2s;
+
+}
+
+.hero .container .content-section .buttons .btn2 {
+    background-color: #ffffff;
+    color: rgb(51, 51, 51);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    padding: 15px 50px;
+    border-radius: 50px;
+    width: 550px;
+    border: 1px solid rgb(178, 178, 178);
+    margin-bottom: 50px;
+    transition: all 0.2s;
+}
+
+.hero .container .content-section .buttons .btn1:hover {
+    transform: scale(1.1, 1.1);
+
+}
+
+.hero .container .content-section .buttons .btn2:hover {
+    transform: scale(1.1, 1.1);
+}
+
+.bg-color {
+    background-color: #F7F5FF;
+    text-align: center;
+    margin-top: 20px;
+    padding: 80px 0;
+    width: 100%;
+
+}
+
+.bg-color .container {
+    width: 80%;
+    margin: auto;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+    line-height: 40px;
+}
+
+span {
+    font-size: 36px;
+    font-weight: 700;
+    color: oklch(0.606 0.25 292.717);
+    line-height: 40px;
+}
+
+p {
+    
+    margin-top: 15px;
+    margin-bottom: 60px;
+}
+
+.compare-table {
+    background-color: #fff;
+    border-radius: 30px;
+    border: 2px rgb(206, 206, 206) solid;
+    padding: 32px;
+    text-align: center;
+}
+
+.compare-table table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.bg-purple .special-purple h3 {
+    color: oklch(0.491 0.27 292.581);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.bg-purple .special-purple p {
+    color: oklch(0.491 0.27 292.581);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 14px;
+}
+
+.compare-table th h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(51, 51, 51);
+    line-height: 20px;
+}
+
+.compare-table thead th:first-child {
+    padding-bottom: 90px;
+}
+
+.compare-table th .table {
+    font-size: 14px;
+    font-weight: 700;
+    color: oklch(0.551 0.027 264.364);
+    line-height: 14px;
+}
+
+.compare-table td:nth-child(2),
+.compare-table th:nth-child(2) {
+    background-color: #EDE9FE;
+    padding: 10px 0;
+}
+
+.compare-table tr:first-child th:nth-child(2) {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.compare-table tr:last-child td:nth-child(2) {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.compare-table td:nth-child(2) span {
+    background-color: #8E51FF;
+    color: #fff;
+    padding: 6px 25px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.purple {
+    color: oklch(0.491 0.27 292.581);
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+}
+
+.bold {
+    color: rgb(51, 51, 51);
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.red-font {
+    color: oklch(0.646 0.222 41.116);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.compare-table td,
+.compare-table th {
+    padding: 10px 5px;
+
+}
+
+.compare-table th:nth-child(1),
+.compare-table tr td:nth-child(1) {
+    text-align: left;
+    vertical-align: middle;
+    /* يخلي النص في نص الخلية */
+    padding-left: 20px;
+
+}
+
+/* خط خفيف تحت كل الصفوف */
+.compare-table tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* الخط الأغمق تحت العناوين */
+.compare-table thead tr th {
+    border-bottom: 2px solid #e0e0e0;
+    /* خط واضح تحت كل عنوان */
+    padding-bottom: 15px;
+}
+
+/* إزالة الخط من آخر صف */
+.compare-table tr:last-child {
+    border-bottom: none;
+}
+
+.sec2-table {
+    width: 25%;
+    margin: auto;
+}
+
+.sec2-table .box {
+    background-color: #fff;
+    border-radius: 20px;
+    border: 1px #E5E7EB solid;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.box .winner {
+    display: flex;
+    align-items: center;
+    padding: 16px 32px;
+}
+
+.box .winner i {
+    font-size: 30px;
+    margin-right: 30px;
+
+}
+
+.box .winner .big-p {
+    font-size: 18px;
+    font-weight: 700;
+    color: oklch(0.627 0.194 149.214);
+    line-height: 28px;
+    margin: 0;
+}
+
+.box .winner p {
+    font-size: 14px;
+    font-weight: 400;
+    color: oklch(0.627 0.194 149.214);
+    line-height: 20px;
+    margin: 0;
+}
+
+.space {
+    text-align: left;
+
+}
+
+.reviews-section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.reviews-section .container {
+    width: 80%;
+    margin: auto;
+    
+}
+
+.reviews-section .container .rate {
+    float: left;
+    width: 30%;
+    position:sticky;
+    top:60px;
+    
+}
+
+.reviews-section .container .cards {
+    float: left;
+    width: 70%;
+    padding-left: 50px;
+
+}
+
+.reviews-section .container .rate .inner {
+    padding: 32px;
+    border-radius: 20px;
+    border: 2px solid rgb(186, 186, 186);
+    text-align: center;
+}
+
+.reviews-section .container .rate .inner h2 {
+    font-size: 60px;
+    font-weight: 700;
+    color: #333;
+    line-height: 60px;
+    margin-bottom: 5px;
+}
+
+.reviews-section .container .rate .inner p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    line-height: 24px;
+    margin-bottom: 32px;
+}
+
+.reviews-section .container .rate .progress span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+.reviews-section .container .rate .progress-bar {
+    width: 70%;
+    height: 15px;
+    display: inline-block;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+    vertical-align: middle;
+    position: relative;
+}
+
+.reviews-section .container .rate .inner .progress-bar:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 70%;
+    height: 100%;
+    background-color: #F0B100;
+    border-radius: 20px;
+
+}
+.reviews-section .container .rate .inner .progress-bar.w-15::after {
+    width: 15%;
+}
+
+.reviews-section .container .rate .inner .progress-bar.w-5::after {
+    width: 5%;
+}
+
+.reviews-section .container .rate .inner .progress-bar.w-75::after {
+    width: 1.5%;
+}
+
+.reviews-section .container .rate .inner .progress-bar.w-half::after {
+    width: 0.5%;
+}
+
+.reviews-section .container .rate .progress span:first-child {
+    width: 30px;
+    text-align: left;
+}
+
+.reviews-section .container .rate .progress span:last-child {
+    width: 40px;
+    text-align: right;
+}
+
+.reviews-section .container .rate .total {
+    border-top: 1px solid rgb(196, 196, 196);
+    margin-top: 32px;
+    padding-top: 24px;
+    text-align: center;
+
+}
+
+.reviews-section .container .rate .total h4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    line-height: 32px;
+}
+
+.reviews-section .container .rate .total p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #333;
+    line-height: 20px;
+}
+
+.reviews-section .container .rate .total div {
+    display: inline-block;
+    width: 48%;
+    vertical-align: middle;
+
+}
+.reviews-section .container .inner{
+    border-radius: 20px;
+    border: 2px solid rgb(186, 186, 186);
+    margin-bottom:24px ;
+    padding: 32px;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info {
+    float: left;
+    width:50%;
+}
+.reviews-section .container .cards .card .inner .review-header .purchase-info{
+    float: left;
+    width:50%;
+    text-align: right;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info img{
+    border-radius: 50%;
+    width: 60px;
+    height:60px;
+    border:3px solid #A684FF;
+    float: left;
+    margin-right: 10px;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info .text-info{
+overflow: hidden;
+float: left;
+text-align: left;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info .text-info h4{
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+    line-height: 28px;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info .text-info p{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(51, 51, 51);
+    line-height: 24px;
+    margin:0;
+}
+.reviews-section .container .cards .card .inner .review-header .user-info .stars {
+    margin-top: 4px;
+}
+.reviews-section .container .cards .card .inner .review-header span{
+font-size: 14px;
+    font-weight: 400;
+    color: rgb(51, 51, 51);
+    line-height: 20px;
+    margin-left: 7px;
+
+}
+.reviews-section .container .cards .card .inner .review-header .purchase-info{
+    text-align: right;
+
+}
+.reviews-section .container .cards .card .inner .review-header .purchase-info span{
+    background-color: #EDE9FE;
+    color:#6E28C7;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    
+   
+}
+.reviews-section .container .cards .card .inner .review-header .purchase-info p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color:#333;
+   
+}
+.reviews-section .container .cards .card .inner .review-body p{
+     font-weight: 400;
+    font-size: 18px;
+    line-height: 29px;
+    color:#333;
+    text-align:left;
+    margin: 0;
+
+    
+}
+.reviews-section .container .cards button {
+width: 250px;
+height: 50px;
+background-color: #8E51FF;
+color: #fff;
+border-radius: 40px;
+border: none;
+padding:15px 32px;
+font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 20px 0;
+   
+}
+.reviews-section .container .cards button:hover{
+    background-color: white;
+    border:#8E51FF 3px solid;
+    color: #8E51FF;
+    
+}
+.bg-color .container {
+    width: 80%;
+    margin:auto;
+}
+.bg-color .container .cards .card{
+    float: left;
+    width: 25%;
+    padding: 20px;
+}
+.bg-color .container .cards .card .inner{
+border-radius: 20px;
+border: 2px solid rgb(226, 226, 226);
+ padding: 24px;
+ background-color: white;
+text-align:left;    
+}
+.bg-color .container .cards .card .inner:hover img{
+   transform: scale(1.05);
+}
+.bg-color .container .cards .card .inner .image {
+    width:210px;
+    position: relative;
+  
+}
+
+.bg-color .container .cards .card .inner .image img{
+    width: 100%;
+    border-radius: 15px;
+    transition: all .3s ease-in-out;
+    z-index: 1;
+    position: relative;
+ }
+ .bg-color .container .cards .card .inner .image span{
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    padding: 4px 12px;
+    position: absolute;
+    top:15px;
+    left:10px;
+    z-index: 2;
+    transition: all .3s ease-in-out;
+ }
+ .bg-color .container .cards .card .inner:hover span{
+  transform: scale(1.05);
+
+ }
+ .tag-accessory{
+background-color: #00BBA7;
+
+ }
+ .tag-essential{
+    background-color: #00C951;
+ }
+ .tag-power{
+    background-color: #00B8DB;
+ }
+ .tag-safety{
+    background-color: #FF6900;
+ }
+.bg-color .container .cards .card .inner h3{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333;
+    margin-top:15px ;
+}
+.bg-color .container .cards .card .inner p{
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333;
+    margin-bottom:15px ;
+}
+.bg-color .container .cards .card .inner h2{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333;
+    display: inline-block;
+    margin-right: 40px;
+}
+.bg-color .container .cards .card .inner button{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #ffffff;
+    display: inline-block;
+    border-radius: 20px;
+    padding: 6px 15px;
+    background-color: #8E51FF;
+    border:none;
+}
+ .container .cards .b{
+width: 250px;
+height: 50px;
+background-color: #ffffff;
+color:#8E51FF;
+border-radius: 70px;
+border:3px solid #8E51FF ;
+padding:12px 32px;
+font-weight: 600;
+font-size: 16px;
+    line-height: 24px;
+    margin: 20px 0;
+   
+}
+.bg-color .container .cards button:hover{
+    background-color: #8E51FF;
+    color: #ffffff;
+    
+}
+.footer{
+    background-color: #101828;
+color: white;
+  padding: 64px 0 32px 0;
+  width: 100%;
+  margin-bottom: 0;
+
+}
+.footer  .container {
+    width: 80%;
+    margin:auto;
+    
+     
+}
+.footer  .container .upper .list {
+    float: left;
+    width:23%;
+    padding-right:100px;
+
+}
+.footer  .container .upper .big-section{
+    float: left;
+    width:31%;
+    padding-right: 100px;
+
+}
+.footer  .container .upper .list h3{
+    font-weight: 600;
+font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 24px;
+}
+.footer  .container .upper .list li{
+    margin-bottom: 12px;
+        font-weight:400;
+font-size: 16px;
+color: oklch(70.7% .022 261.325);
+    line-height: 24px;
+    transition: all .3s;
+}
+.footer  .container .upper .list li:hover{
+    color: white;
+}
+.footer  .container .upper .big-section .logo{
+    color: white;
+    margin-bottom: 24px;
+    display: inline-block;
+}
+.footer  .container .upper .big-section p{
+ margin-bottom: 24px;
+        font-weight:400;
+font-size: 16px;
+    line-height: 26px;
+    display: inline-block;
+}
+
+.footer  .container .upper .big-section .icons i{
+    background-color:#1e2635;
+    border-radius: 8px;
+    padding: 12px 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+    margin-right: 10px;
+    transition: all .3s;
+}
+.footer  .container .upper .big-section .icons i.fb:hover {
+  background-color: #1877F2;
+  color: white;
+}
+ .footer  .container .upper .big-section .icons i.tw:hover {
+  background-color: #1DA1F2;
+  color: white;
+}
+.footer  .container .upper .big-section .icons i.ln:hover {
+  background-color: #E4405F;
+  color: white;
+}
+.footer  .container .upper .big-section .icons i.yt:hover {
+  background-color: #FF0000;
+  color: white;
+}
+
+.footer .container .upper .list ul{
+    list-style: none;
+}
+.footer .container .lower .text p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #ffffff;
+    padding-top: 32px;
+     float: left;
+    margin: auto;
+
+}
+.footer .container .lower {
+ border-top: 1px solid #222d3e;
+    width: 100%;
+    margin: 30px 0;
+    margin: 30px 0;
+    overflow: hidden; 
+    padding-top: 32px;
+}
+.footer .container .lower .pay-images{
+     float: right;
+    margin: auto;
+    padding-top:32px ;
+}
+.footer .container .lower .pay-images img{
+  width:auto;
+  height: 40px;
+    float: left;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 20px;
+    padding: 10px;
+    text-align: center;
+    
+}
+::selection {
+  background-color:#8E51FF;
+  color: #fff;
+}
+
