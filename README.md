@@ -14,9 +14,6 @@ It includes sections like product cards, a hover effects area, and a styled foot
 - Footer with social media icons  
 - Product cards with category tags  
 
-## 📸 Preview
-![Screenshot](images/preview.png)
-
 ## 🌐 Live Demo
 [View on GitHub Pages](https://yourusername.github.io/dji-accessories-website)
 
