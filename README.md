@@ -15,7 +15,7 @@ It includes sections like product cards, a hover effects area, and a styled foot
 - Product cards with category tags  
 
 ## 🌐 Live Demo
-[View on GitHub Pages](https://yourusername.github.io/dji-accessories-website)
+[View on GitHub Pages](https://febbroniamalak.github.io/drone-store-landing-page/)
 
 ## 👩‍💻 Author
 **Febbronia Malak**
